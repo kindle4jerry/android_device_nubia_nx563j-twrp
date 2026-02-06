@@ -1,5 +1,5 @@
 # android_device_nubia_nx563j
-Tree for building TWRP for Nubia Z17 (Decryption works on Android 11/12.x/13.x ROMs)
+Tree for building OFRP for Nubia Z17 (Decryption works on Android 15 ROMs)
 
 ## Kernel Sources
 
@@ -7,11 +7,15 @@ https://github.com/Cyborg2017/android_kernel_nubia_msm8998-oss/tree/lineage-20.0
 
 ## To compile
 
-export ALLOW_MISSING_DEPENDENCIES=true
+Read the OFRP wiki. https://wiki.orangefox.tech/
 
-. build/envsetup.sh && lunch omni_nx563j-eng
-
+```bash
+source build/envsetup.sh
+lunch twrp_nx563j-eng
 mka adbd recoveryimage
+```
+
+*VARs are inclued in devicetree's envsetup.sh
 
 ## Device specifications
 
